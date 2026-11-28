@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anjali Singh — Software Engineer, Researcher &amp; Illustrator</title>
+<meta name="description" content="Portfolio of Anjali Singh: software engineering, human-centred research and visual storytelling.">
+<style>
+:root{color-scheme:light;--bg:#dff2fb;--ink:#26343a;--muted:#526873;--line:#b8d8e7;--accent:#426f83;--panel:#edf8fc;--shadow:#bdddea}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#493326;--ink:#f5e9d9;--muted:#d1bda9;--line:#715542;--accent:#e6bd91;--panel:#59402f;--shadow:#38271e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;transition:background .25s,color .25s}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}.wrap{width:min(960px,calc(100% - 44px));margin:auto}
+nav{height:72px}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em}.navright{display:flex;align-items:center;gap:28px}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:13px}.navlinks a.tab{border:1.5px solid var(--accent);border-radius:99px;padding:3px 12px;color:var(--ink)}.navlinks a.tab:hover{background:var(--accent);color:var(--bg)}.theme{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:8px 13px;font:inherit;font-size:12px;cursor:pointer}
+.hero{min-height:540px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;padding:55px 0 10px}.eyebrow,.label{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);font-weight:800}.hero h1{font-size:clamp(40px,6vw,66px);line-height:1.07;letter-spacing:-.065em;font-weight:750;max-width:600px;margin:20px 0}.hero p{font-size:17px;line-height:1.8;color:var(--muted);max-width:550px;margin:0}.hero p strong{color:var(--ink)}.hero-links{margin-top:27px;display:flex;gap:22px;font-size:13px}.hero-links a{border-bottom:1px solid var(--accent);padding-bottom:3px}.character-stage{height:390px;display:grid;place-items:center;position:relative}.pixel-scene{width:min(100%,390px);height:auto;overflow:visible}.hello{position:absolute;right:2%;top:7%;width:140px;height:60px;transform:rotate(2deg);color:#26343a;font-size:13px;font-weight:600}.hello svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.hello span{position:relative;display:grid;place-items:center;height:42px}.spark{position:absolute;color:var(--accent);font-size:23px;animation:float 3s ease-in-out infinite}.spark.one{left:10%;top:20%}.spark.two{right:12%;bottom:17%;animation-delay:1s}@keyframes float{50%{transform:translateY(-9px) rotate(12deg)}}.wave{transform-box:fill-box;transform-origin:bottom left;animation:wave 2.4s ease-in-out infinite}@keyframes wave{0%,70%,100%{transform:rotate(0)}78%,88%{transform:rotate(-13deg)}}
+section{padding:72px 0;border-top:1px dashed var(--line)}h2{font-size:31px;line-height:1.2;letter-spacing:-.045em;font-weight:750;margin:10px 0 18px}.intro{color:var(--muted);max-width:620px;margin:14px 0 34px}.work{display:grid;grid-template-columns:145px 1fr;gap:28px;padding:25px 0;border-top:1px solid var(--line)}.work:first-of-type{border-top:0}.work .meta{font-size:12px;color:var(--muted);padding-top:5px}.work h3{font-size:21px;line-height:1.3;letter-spacing:-.03em;font-weight:700;margin:0 0 9px}.work p{margin:0;color:var(--muted);font-size:15px;max-width:650px}.work .detail{font-size:12px;color:var(--muted);margin-top:11px}.work a{color:var(--accent);border-bottom:1px solid var(--accent)}.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px}.about-grid p{margin:0 0 16px;color:var(--muted)}.facts{font-size:13px;color:var(--muted)}.facts div{padding:12px 0;border-top:1px solid var(--line)}.facts strong{display:block;color:var(--ink);font-weight:700}.closing{padding:85px 0 55px}.closing h2{font-size:clamp(28px,3.6vw,38px);max-width:600px}.closing p{color:var(--muted)}.contact{display:flex;gap:22px;margin-top:25px;font-size:14px}.toast{font-size:12px;color:var(--accent);align-self:center;opacity:0;transition:opacity .2s}.toast.show{opacity:1}.contact a{border-bottom:1px solid var(--accent);padding-bottom:3px}footer{border-top:1px dashed var(--line);padding:20px 0 30px;color:var(--muted);font-size:11px}
+.facts a{color:var(--accent)}.facts .seeall{display:inline-block;margin-top:14px;font-size:12px;padding-bottom:2px;border-bottom:1px solid var(--accent)}
+
+.play{position:relative;height:230px;margin:0 0 62px;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation;border-radius:14px}.play:focus-visible{outline:2px dashed var(--accent);outline-offset:6px}
+.play .ground{position:absolute;left:0;bottom:30px;width:100%;height:12px;color:var(--muted);overflow:hidden}
+.play .world{position:absolute;inset:0;overflow:hidden;pointer-events:none}.play .obj{position:absolute;left:0;will-change:transform}.play .item svg{display:block;animation:bob 1.6s ease-in-out infinite}.play .item:nth-child(2n) svg{animation-delay:-.5s}@keyframes bob{50%{transform:translateY(-5px) rotate(4deg)}}
+.play .runner{position:absolute;left:44px;bottom:36px;width:58px;height:90px;opacity:0;will-change:transform}.play .runner.show{opacity:1}.play .runner svg{display:block;overflow:visible}.play .runner.hit svg{transform:rotate(-14deg);transform-origin:50% 100%}
+@keyframes swing{from{transform:rotate(-32deg)}to{transform:rotate(32deg)}}
+.play .runner.run .legA{animation:swing .3s ease-in-out infinite alternate}.play .runner.run .legB{animation:swing .3s ease-in-out infinite alternate-reverse}.play .runner.run .arm{animation:swing .3s ease-in-out infinite alternate-reverse}
+.play .runner.air .legA{transform:rotate(30deg)}.play .runner.air .legB{transform:rotate(-18deg)}.play .runner.air .arm{transform:rotate(-70deg)}
+.play .msg{position:absolute;left:0;right:0;top:34%;text-align:center;display:flex;flex-direction:column;gap:6px;pointer-events:none}.play .msg b{font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}.play .msg span{font-size:13px;color:var(--muted)}.play .msg.hidden{display:none}
+.play .score{position:absolute;right:4px;top:4px;font-size:13px;font-weight:700;color:var(--accent);pointer-events:none}
+.play .pop{position:absolute;font-weight:800;font-size:15px;color:var(--accent);pointer-events:none;animation:pop .7s ease-out forwards}@keyframes pop{to{transform:translateY(-34px);opacity:0}}
+@media(max-width:700px){.wrap{width:calc(100% - 36px)}.navlinks{gap:12px}.navlinks a.hm{display:none}.navright{gap:12px}.hero{grid-template-columns:1fr;gap:8px;padding:65px 0 20px}.hero h1{font-size:clamp(42px,12vw,58px)}.character-stage{height:310px;grid-row:1}.pixel-scene{width:290px}.hello{right:4%;top:2%}.work{grid-template-columns:1fr;gap:7px}.about-grid{grid-template-columns:1fr;gap:20px}.bridge{padding:24px}section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="wobble" x="-3%" y="-8%" width="106%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter><filter id="rough2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></defs></svg>
+<nav><div class="wrap nav"><a class="brand" href="#top">anjali<span style="color:var(--accent)">.</span></a><div class="navright"><div class="navlinks"><a class="hm" href="#work">Work</a><a class="tab" id="artLink" href="artwork.html" target="_blank" rel="noopener">My Artwork</a><a id="cvLink" href="Anjali_Singh_CV.pdf" target="_blank" rel="noopener">CV</a><a class="hm" href="#about">About</a><a class="hm" href="#contact">Contact</a></div><button class="theme" id="themeToggle" type="button" aria-label="Switch colour theme">☾ Dark mode</button></div></div></nav>
+<main id="top" class="wrap">
+<header class="hero">
+<div><div class="eyebrow">A curious mind, making things</div><h1>Hi, I’m Anjali<span style="color:var(--accent)">!</span></h1><p>I love <strong>tech, research and visual storytelling</strong>—and exploring how each can connect with the others.</p><div class="hero-links"><a href="#work">A little of what I do ↓</a><a href="https://www.youtube.com/@trulyanjali" target="_blank" rel="noreferrer">Truly Anjali ↗</a></div></div>
+<div class="character-stage"><span class="spark one">✳</span><span class="spark two">✦</span><div class="hello"><svg viewBox="0 0 140 60" aria-hidden="true"><g filter="url(#rough)" stroke="#1d1a19" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path fill="#fbf6ea" d="M15 6Q64 2 123 7Q137 9 136 24Q138 37 124 41Q76 46 47 43L28 56L32 42Q9 40 8 25Q6 9 15 6Z"/></g></svg><span>hi, hello! :)</span></div>
+<svg class="pixel-scene" viewBox="0 0 240 270" role="img" aria-label="Hand-drawn girl with rectangular glasses and a brown and black striped T-shirt waving hello">
+<defs>
+<filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.4"/></filter>
+<clipPath id="shirtClip"><path d="M84 106Q120 99 156 106L175 124L184 188Q120 200 56 188L65 124Z"/></clipPath>
+</defs>
+<g filter="url(#rough)" stroke="#282522" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+<!-- shadow --> <ellipse cx="120" cy="247" rx="67" ry="9" fill="var(--shadow)" stroke="none"/>
+<!-- hair behind --> <path fill="#292321" d="M76 54Q76 30 120 28Q164 30 164 54L167 118Q167 140 152 147L149 131L91 131L88 147Q73 140 73 118Z"/>
+<!-- legs --> <path fill="#d7a77f" d="M102 186L119 186L117 232L103 232ZM127 186L144 186L143 232L129 232Z"/>
+<!-- shoes --> <path fill="#3a302d" d="M97 231Q97 226 104 226L119 227L121 241L93 241Q92 235 97 231ZM126 227L140 226Q148 227 148 232Q152 237 150 241L124 241Z"/>
+<!-- oversized shirt torso --> <path fill="#302b29" d="M84 106Q120 99 156 106L175 124L184 188Q120 200 56 188L65 124Z"/>
+<g clip-path="url(#shirtClip)" stroke="none" fill="#8b5a3c"><path d="M60 113Q120 107 180 113L180 126Q120 121 60 126Z"/><path d="M55 137Q120 131 185 137L185 150Q120 145 55 150Z"/><path d="M52 161Q120 155 188 161L188 174Q120 169 52 174Z"/></g>
+<path d="M84 106Q120 99 156 106L175 124L184 188Q120 200 56 188L65 124Z" fill="none"/>
+<!-- sketchy shading on shirt --> <g stroke="#1d1a19" stroke-width="1.6" opacity=".55"><path d="M72 176l8 -5M80 180l8 -5M88 183l8 -5"/><path d="M152 178l8 5M160 175l8 5"/></g>
+<!-- sleeves --> <path fill="#302b29" d="M68 118L48 130L34 172L53 181L77 141ZM172 118L192 130L206 172L187 181L163 141Z"/>
+<path fill="#8b5a3c" stroke="none" d="M44 150L63 140L69 152L50 163ZM197 150L178 140L172 152L191 163Z"/>
+<!-- waving hand/arm --> <g class="wave"><path d="M197 176L197 143" stroke="#282522" stroke-width="17"/><path d="M197 176L197 143" stroke="#d7a77f" stroke-width="12.5"/>
+<g stroke="#282522" stroke-width="7"><path d="M191 130L190 114M196 128L196 109M201 129L202 111M206 132L209 118M189 138L181 130"/></g>
+<g stroke="#d7a77f" stroke-width="3.6"><path d="M191 130L190 114M196 128L196 109M201 129L202 111M206 132L209 118M189 138L181 130"/></g>
+<ellipse cx="198" cy="136" rx="10" ry="11" fill="#d7a77f" stroke="none"/></g>
+<!-- neck --> <path fill="#d7a77f" d="M108 92L108 111Q120 120 133 111L133 92Z"/>
+<!-- face --> <path fill="#e4b68f" d="M84 52Q84 46 91 46L150 46Q157 46 157 52L157 92Q150 118 120 118Q92 118 84 92Z"/>
+<!-- side locks --> <path fill="#292321" d="M78 72Q72 100 76 135L88 139L88 82ZM163 72Q169 100 165 135L153 139L153 82Z"/>
+<!-- hair cap + fringe --> <path fill="#292321" d="M77 82Q72 38 100 31Q120 25 142 31Q168 38 164 82L158 84L156 66Q150 55 138 62L132 76L123 60L113 76L106 60L96 74L90 66L84 84Z"/>
+<!-- cheeks --> <g stroke="none" fill="#d9847a" opacity=".45"><ellipse cx="96" cy="97" rx="6" ry="3.5"/><ellipse cx="146" cy="97" rx="6" ry="3.5"/></g>
+<!-- glasses --> <g fill="#ffffff" fill-opacity=".22" stroke-width="3.6"><rect x="89" y="70" width="27" height="19" rx="3"/><rect x="126" y="70" width="27" height="19" rx="3"/><path d="M116 77Q121 74 126 77" fill="none"/><path d="M89 74L82 71M153 74L160 71" fill="none"/></g>
+<!-- eyes and smile --> <circle cx="103" cy="79" r="2.6" fill="#292321" stroke="none"/><circle cx="139" cy="79" r="2.6" fill="#292321" stroke="none"/><path d="M112 99q9 8 18 0" fill="none" stroke="#9d554c" stroke-width="2.8"/>
+</g>
+</svg></div>
+</header>
+<div class="play" id="play" role="button" tabindex="0" aria-label="Tiny jumping game. Click to play: jump over cacti and collect the iPad, pencil and laptop."><div class="score" id="score"></div><div class="msg" id="msg"><b>click to play</b><span>jump the cacti · grab the iPad, pencil &amp; laptop</span></div><div class="world" id="world"></div><div class="runner" id="runner"><svg viewBox="0 0 80 124" width="58" height="90" aria-hidden="true"><defs><clipPath id="tshirtClip"><path d="M24 58Q40 51 58 58L66 68L68 98Q42 106 14 98L16 68Z"/></clipPath></defs><g filter="url(#rough2)" stroke="#282522" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path fill="#292321" d="M20 22Q20 4 42 4Q62 6 60 26L58 66Q54 74 46 72L40 60L24 64Q16 44 20 22Z"/><g class="legB" style="transform-origin:38px 98px"><path fill="#c99870" d="M36 96L46 96L45 116L37 116Z"/><path fill="#3a302d" d="M36 115L45 115L52 119Q52 123 48 123L35 123Z"/></g><g class="legA" style="transform-origin:38px 98px"><path fill="#d7a77f" d="M30 96L40 96L39 116L31 116Z"/><path fill="#3a302d" d="M30 115L39 115L46 119Q46 123 42 123L29 123Z"/></g><path fill="#302b29" d="M24 58Q40 51 58 58L66 68L68 98Q42 106 14 98L16 68Z"/><g clip-path="url(#tshirtClip)" stroke="none" fill="#8b5a3c"><path d="M10 64Q40 60 74 64L74 73Q40 69 10 73Z"/><path d="M10 80Q40 76 74 80L74 89Q40 85 10 89Z"/></g><path fill="#d7a77f" d="M36 46L36 58Q42 61 48 58L48 46Z"/><path fill="#e4b68f" d="M26 22Q28 12 42 11Q57 12 57 27L57 39Q55 51 42 53Q29 51 27 39Z"/><path fill="#e4b68f" d="M57 31Q62 34 57 37"/><path fill="#292321" d="M25 26Q26 8 44 9Q60 10 58 28L53 22Q45 17 38 23L31 21L29 36Z"/><g fill="#fff" fill-opacity=".22" stroke-width="2.8"><rect x="44" y="25" width="14" height="11" rx="2.5"/><path d="M44 29L30 27" fill="none"/></g><circle cx="52" cy="31" r="2" fill="#292321" stroke="none"/><ellipse cx="46" cy="41" rx="4" ry="2.5" fill="#d9847a" opacity=".45" stroke="none"/><path d="M48 44Q52 47 56 43" fill="none" stroke="#9d554c" stroke-width="2.2"/><g class="arm" style="transform-origin:50px 64px"><path fill="#302b29" d="M45 62L56 62L63 84L52 88Z"/><circle cx="57" cy="90" r="4.5" fill="#d7a77f"/></g></g></svg></div><svg class="ground" aria-hidden="true"><defs><pattern id="gp" width="240" height="12" patternUnits="userSpaceOnUse"><path d="M0 6Q30 3 60 6T120 6T180 7T240 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M40 10h6M130 9h4M200 10h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></pattern></defs><rect width="100%" height="12" fill="url(#gp)"/></svg></div>
+<section id="work">
+<div class="label">Selected work</div><p class="intro">I’m drawn to the space between people and technology. Sometimes that means observing how a system is experienced; sometimes it means building one; sometimes it means telling a story through images and motion.</p>
+<article class="work"><div class="meta">Research · 2022–24</div><div><h3>When AI meets the road</h3><p>As part of a research project at IIIT Hyderabad, I contributed to work examining how bus drivers experience AI-enabled driver-assistance systems in Indian public transport. It made questions of trust, context and human judgement feel just as important as the technology itself.</p><div class="detail">Co-authored research-in-progress paper · AIS SIG GlobDev Pre-ICIS Workshop, 2023 · <a href="https://arxiv.org/abs/2312.10319" target="_blank" rel="noreferrer">Read the paper</a> · With Prof. <a href="https://www.iiit.ac.in/faculty/nimmi-rangaswamy/" target="_blank" rel="noreferrer">Nimmi Rangaswamy</a></div></div></article>
+<article class="work"><div class="meta">HCI · 2024</div><div><h3>Identity and culture on digital platforms</h3><p>In an HCI project exploring Grindr, I looked at how people navigate identity, anonymity and social perception within a platform. It was another way of asking how design choices shape the way people relate to one another.</p><div class="detail">Course research project · IIIT Hyderabad · <a href="https://canva.link/xyf9djm7pvh4w7o" target="_blank" rel="noreferrer">View the project ↗</a></div></div></article>
+<article class="work"><div class="meta">Research</div><div><h3>Exploring the political pulse on Telegram</h3><p>This project asked how offline public perception compares with what people say in Telegram groups about the government’s handling of specific issues. We collected text data from 20 official and unofficial politically affiliated groups from 2017 to 2023, identified the most discussed topics and extracted the sentiment towards them, then ran surveys on the same subjects to compare online and offline attitudes. Survey responses were far more negative than the group discussions, which we read as a mix of agenda-driven groups, social pressure to conform, and sampling bias in who answered.</p><div class="detail">Telegram data analysis + surveys · <a href="https://www.notion.so/anjalish/Exploring-the-Political-Pulse-on-Telegram-6ed86ab5dab54980b1b7513995d37447" target="_blank" rel="noreferrer">Read the report ↗</a></div></div></article>
+<article class="work"><div class="meta">Building · 2024–now</div><div><h3>Making complex systems easier to work with</h3><p>At Swimlane, I build backend and platform features for a SaaS product. My work has included import/export workflows, reusable content packages and integrations. More recently, I, along with my team, built a hackathon-winning AI troubleshooting-agent prototype that went on to inform a product feature.</p><div class="detail">Software Engineer · Swimlane</div></div></article>
+<article class="work"><div class="meta">Making · 2020–now</div><div><h3>Truly Anjali: learning to tell stories</h3><p>Alongside my technical work, I’ve been making videos for my YouTube channel since 2020. It began as a way to document college life and travel, and has grown to include creative process, illustration and animation. Making videos has taught me to pay attention, find a point of view and turn an experience into a story.</p><div class="detail"><a href="https://www.youtube.com/@trulyanjali" target="_blank" rel="noreferrer">Watch the videos ↗</a></div></div></article>
+
+</section>
+<section id="about">
+<div class="label">A little more context</div><h2>About me</h2>
+<div class="about-grid"><div><p>I’m Anjali, an Electronics and Communication Engineering graduate from IIIT Hyderabad and a software engineer at Swimlane. My experiences have taken me from field research and HCI coursework to building software used in real product environments.</p><p>I’ve also kept a creative practice running alongside that path: drawing, experimenting with 2D animation and making videos. I don’t see these as unrelated interests. They’re different ways of observing the world, exploring an idea and making something that another person can experience.</p><p>I’m interested in continuing to explore human-centred technology, social computing and creative tools—especially where thoughtful research and hands-on making can inform each other.</p></div><div class="facts"><div><strong>Education</strong>B.Tech, Electronics & Communication Engineering<br>IIIT Hyderabad · 2020–2024</div><div><strong>Currently</strong>Software Engineer<br>Swimlane · July 2024–present</div><div><strong>Also</strong>Illustration · 2D animation · Video storytelling<a class="seeall" id="artLink2" href="artwork.html" target="_blank" rel="noopener">See my artwork →</a></div><div><strong>Research experience</strong>CSHAI, IIIT Hyderabad · 2022–2024</div></div></div>
+</section>
+<section class="closing" id="contact"><div class="label">Get in touch</div><p style="margin:14px 0 0">Thanks for spending a little time here.</p><div class="contact"><a href="mailto:anjali.singh5189@gmail.com" id="emailLink" title="Click to copy my email">Email</a><a href="https://www.linkedin.com/in/anjali-singh-005/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://www.youtube.com/@trulyanjali" target="_blank" rel="noreferrer">YouTube</a><a href="https://github.com/anjalish05" target="_blank" rel="noreferrer">GitHub</a><span class="toast" id="toast" role="status">Email copied ✓</span></div></section>
+</main><footer><div class="wrap">Anjali Singh</div></footer>
+<script>
+const root=document.documentElement;const toggle=document.getElementById('themeToggle');
+function setTheme(theme){root.dataset.theme=theme;toggle.textContent=theme==='dark'?'☀ Light mode':'☾ Dark mode';}
+let t='light';try{t=localStorage.getItem('theme')||'light'}catch(e){}setTheme(t);
+const emailLink=document.getElementById('emailLink'),toast=document.getElementById('toast');
+emailLink.addEventListener('click',()=>{const a='anjali.singh5189@gmail.com';try{navigator.clipboard.writeText(a).then(()=>{toast.textContent='Email copied ✓ ('+a+')';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),3500)})}catch(e){toast.textContent=a;toast.classList.add('show')}});
+toggle.addEventListener('click',()=>{const n=root.dataset.theme==='dark'?'light':'dark';setTheme(n);try{localStorage.setItem('theme',n)}catch(e){}});
+</script>
+
+<script>
+(function(){
+const play=document.getElementById('play'),world=document.getElementById('world'),runner=document.getElementById('runner'),scoreEl=document.getElementById('score'),msg=document.getElementById('msg'),gp=document.getElementById('gp');
+const GROUND=36,RW=58,RH=90,RX=44,G=1900,V0=590;
+const ink='#282522';
+const wrap=(w,h,vb,inner)=>'<svg width="'+w+'" height="'+h+'" viewBox="'+vb+'" style="overflow:visible"><g filter="url(#rough2)" stroke="'+ink+'" stroke-linecap="round" stroke-linejoin="round">'+inner+'</g></svg>';
+const ITEM={
+ ipad:wrap(36,36,'0 0 40 40','<rect x="8" y="3" width="24" height="34" rx="4" fill="#fbf6ea" stroke-width="2.4"/><rect x="11.5" y="7" width="17" height="24" rx="1.5" fill="#bfe0ee" stroke-width="1.6"/><path d="M14 20Q17 14 20 20T26 18" fill="none" stroke-width="1.6"/><circle cx="20" cy="34" r="1.3" fill="'+ink+'" stroke="none"/>'),
+ pencil:wrap(36,36,'0 0 40 40','<g transform="rotate(40 20 20)"><rect x="15.5" y="7" width="9" height="24" fill="#e6bd5a" stroke-width="2.2"/><rect x="15.5" y="3" width="9" height="4.5" fill="#b9c1c6" stroke-width="2"/><rect x="15.5" y="-1" width="9" height="4.5" rx="2" fill="#e58c8c" stroke-width="2"/><path d="M15.5 31L24.5 31L20 39Z" fill="#f1d9b5" stroke-width="2.2"/><path d="M18.3 35.5L21.7 35.5L20 39Z" fill="'+ink+'" stroke="none"/></g>'),
+ laptop:wrap(36,36,'0 0 40 40','<rect x="4" y="5" width="32" height="22" rx="3" fill="#fbf6ea" stroke-width="2.4"/><rect x="7.5" y="8.5" width="25" height="15" fill="#bfe0ee" stroke-width="1.4"/><path d="M16 13L12 16L16 19M24 13L28 16L24 19" fill="none" stroke-width="1.8"/><path d="M20 27V33M12 34H28" fill="none" stroke-width="3"/>')
+};
+const cg=dx=>'<g transform="translate('+dx+' 0)" fill="none"><g stroke="'+ink+'" stroke-width="11"><path d="M18 50V10M18 38H9V26M18 30H27V18"/></g><g stroke="#6f9a5a" stroke-width="6.6"><path d="M18 50V10M18 38H9V26M18 30H27V18"/></g></g>';
+const CACT={
+ small:{w:27,h:42,hit:[8,36],svg:wrap(27,42,'0 0 36 56',cg(0))},
+ tall:{w:36,h:56,hit:[10,50],svg:wrap(36,56,'0 0 36 56',cg(0))},
+ double:{w:58,h:49,hit:[8,44],svg:wrap(58,49,'0 0 66 56',cg(0)+cg(30))}
+};
+const types=['ipad','pencil','laptop'];
+let state='idle',objs=[],score=0,best=0,vy=0,h=0,speed=290,last=0,spawnT=0,scroll=0,visible=true,cls='';
+try{best=+localStorage.getItem('dinoBest')||0}catch(e){}
+function W(){return play.clientWidth}
+function addObj(kind,name,x,off){
+ const el=document.createElement('div');el.className='obj '+(kind==='item'?'item':'cactus');
+ let w,hh;if(kind==='item'){w=36;hh=36;el.innerHTML=ITEM[name]}else{const c=CACT[name];w=c.w;hh=c.h;el.innerHTML=c.svg}
+ el.style.cssText='bottom:'+(GROUND+off)+'px;width:'+w+'px;height:'+hh+'px;transform:translateX('+x+'px)';
+ world.appendChild(el);
+ const o={el,kind,name,x,w,h:hh,off};objs.push(o);return o;
+}
+function clearWorld(){world.innerHTML='';objs=[]}
+function decor(){
+ clearWorld();const w=W();
+ addObj('item','ipad',w*.30,98);addObj('cactus','tall',w*.47,0);addObj('item','pencil',w*.62,104);addObj('cactus','small',w*.76,0);addObj('item','laptop',w*.88,98);
+}
+function updateScore(){scoreEl.textContent=state==='idle'?'':'✦ '+score+(best?'   best '+best:'')}
+function setCls(){
+ const c='runner show'+(state==='running'?(h>0?' air':' run'):'')+(state==='over'?' hit':'');
+ if(c!==cls){runner.className=c;cls=c}
+}
+function pos(){runner.style.transform='translate3d(0,'+(-h)+'px,0)'}
+function start(){
+ clearWorld();score=0;h=0;vy=0;speed=290;spawnT=.7;state='running';scroll=0;
+ msg.classList.add('hidden');updateScore();setCls();pos();last=performance.now();requestAnimationFrame(frame);
+}
+function over(){
+ state='over';if(score>best){best=score;try{localStorage.setItem('dinoBest',best)}catch(e){}}
+ msg.innerHTML='<b>oops!</b><span>you scored '+score+' · click to try again</span>';msg.classList.remove('hidden');updateScore();setCls();
+}
+function spawn(){
+ const x=W()+30,r=Math.random();
+ if(r<.38){addObj('item',types[Math.random()*3|0],x,98+Math.random()*14)}
+ else{
+  const k=['small','tall','double'][Math.random()*3|0],c=addObj('cactus',k,x,0);
+  if(Math.random()<.3)addObj('item',types[Math.random()*3|0],x+c.w/2-18,112);
+ }
+ spawnT=(300+Math.random()*260)/speed+.15;
+}
+function hit(a,b){return a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1]}
+function popAt(x,y){const s=document.createElement('span');s.className='pop';s.textContent='+1';s.style.left=x+'px';s.style.bottom=y+'px';world.appendChild(s);setTimeout(()=>s.remove(),700)}
+function frame(t){
+ if(state!=='running')return;
+ if(!visible||document.hidden){last=t;requestAnimationFrame(frame);return}
+ const dt=Math.min((t-last)/1000,.05);last=t;
+ speed=Math.min(290+score*8,520);
+ if(h>0||vy>0){vy-=G*dt;h+=vy*dt;if(h<=0){h=0;vy=0}}
+ pos();setCls();
+ scroll+=speed*dt;gp.setAttribute('patternTransform','translate('+(-(scroll%240))+' 0)');
+ spawnT-=dt;if(spawnT<=0)spawn();
+ const rb=[RX+14,h+6,RX+RW-14,h+RH-8];
+ for(let i=objs.length-1;i>=0;i--){
+  const o=objs[i];o.x-=speed*dt;o.el.style.transform='translateX('+o.x+'px)';
+  if(o.x<-80){o.el.remove();objs.splice(i,1);continue}
+  if(o.kind==='item'){
+   if(hit(rb,[o.x+5,o.off+5,o.x+o.w-5,o.off+o.h-5])){score++;popAt(o.x,GROUND+o.off+o.h);o.el.remove();objs.splice(i,1);updateScore()}
+  }else{
+   const c=CACT[o.name];
+   if(hit(rb,[o.x+5,0,o.x+o.w-5,c.hit[1]-4])){over();return}
+  }
+ }
+ requestAnimationFrame(frame);
+}
+function act(){
+ if(state==='idle'||state==='over'){start();return}
+ if(state==='running'&&h===0){vy=V0;h=.01}
+}
+play.addEventListener('pointerdown',e=>{e.preventDefault();act()});
+document.addEventListener('keydown',e=>{
+ if(e.code==='Space'||e.code==='ArrowUp'||e.code==='Enter'){
+  if(state==='running'||document.activeElement===play){e.preventDefault();act()}
+ }
+});
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting}).observe(play);
+decor();
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(state==='idle')decor()},150)});
+})();
+</script>
+</body></html>
